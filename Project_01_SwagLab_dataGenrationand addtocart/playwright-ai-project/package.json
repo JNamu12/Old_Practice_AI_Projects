@@ -1,0 +1,13 @@
+{
+  "name": "playwright-ai-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "openai": "^4.0.0",
+    "dotenv": "^16.0.0"
+    ,"xlsx": "^0.18.5"
+  }
+}

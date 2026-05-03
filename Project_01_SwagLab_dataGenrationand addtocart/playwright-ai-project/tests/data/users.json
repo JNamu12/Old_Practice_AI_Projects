@@ -1,0 +1,4 @@
+[
+  { "firstName": "Alice", "lastName": "Johnson", "postalCode": "10001" },
+  { "firstName": "Bob", "lastName": "Smith", "postalCode": "90210" }
+]
